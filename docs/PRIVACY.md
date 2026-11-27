@@ -20,4 +20,4 @@ Permissions demandées et pourquoi :
 | hôte `pitch-icam.rima1.fr` | lecture de l'API PITCH via ta session |
 | hôte `planning.icam.fr` | lecture de ton flux iCal |
 
-Outil étudiant open source, non officiel, sans lien avec l'éditeur de PITCH (RimaOne) ni avec l'Icam. Contact : thomas.pitaval@2030.icam.fr.
+Outil étudiant non officiel, sans lien avec l'éditeur de PITCH (RimaOne) ni avec l'Icam. Contact : thomas.pitaval@2030.icam.fr.

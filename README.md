@@ -3,7 +3,7 @@
 **Extension Chrome pour les étudiants Icam : ton agenda, ta prochaine chance, ta trajectoire 70 %.**
 Relie trois sources que l'école fournit séparément : **Hyperplanning** (quand a lieu un cours), le **syllabus** (quels critères chaque cours évalue) et **PITCH** (quels critères tu as déjà démontrés).
 
-Par Thomas Pitaval, Icam Lille, Bachelor International promo 2030 · open source · v1.7.5.0 · [changelog](docs/CHANGELOG.md)
+Par Thomas Pitaval, Icam Lille, Bachelor International promo 2030 · code source consultable · v1.7.5.0 · [changelog](docs/CHANGELOG.md)
 
 **[Télécharger PITCH+ (zip)](https://github.com/pitavaldev/pitchplus/releases/latest/download/pitchplus.zip)** · [guide d'installation en français et en anglais](docs/install.html)
 
@@ -82,6 +82,10 @@ Pour un autre programme : même Excel (même format), `--program <CODE>` tel que
 - Jointures vérifiées sur compte réel le 9 septembre 2026 ([rapport](docs/reports/pitch-join.md)) : `CourseCode` → unité 99,6 % (2 136/2 145 séances), `TraitCode` → critère 100 % (1 221/1 221). `MIA_EXP8` est la seule unité de PITCH absente du syllabus embarqué.
 - Mapping cours × critères 2025-2026, syllabus 2026-2027 (98 critères sans cours dans l'Excel, 6 unités présentes seulement dans le PDF, 4 seulement dans l'Excel). Demander l'Excel 2026-2027 à l'école.
 - Firefox : non testé (MV3 compatible sur le principe).
+
+## Licence
+
+Le code est **consultable publiquement, mais n'est placé sous aucune licence libre** : tous droits réservés, Thomas Pitaval, 2026. Toute réutilisation, adaptation ou redistribution — par l'Icam comme par un tiers — nécessite mon accord écrit préalable. Lire, étudier et exécuter le code pour son usage personnel reste évidemment libre.
 
 ## Contact
 

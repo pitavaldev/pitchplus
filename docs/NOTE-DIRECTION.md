@@ -8,7 +8,7 @@ Un étudiant du Bachelor International doit ouvrir quatre outils pour répondre 
 
 ## La solution
 
-PITCH+ est une extension de navigateur, gratuite et open source, qui relie les trois sources déjà fournies par l'école et répond aux trois questions :
+PITCH+ est une extension de navigateur, gratuite, dont le code source est consultable, qui relie les trois sources déjà fournies par l'école et répond aux trois questions :
 
 1. **Qu'est-ce qui arrive ?** L'agenda Hyperplanning, chaque séance annotée : *n critères à démontrer ici, m déjà démontrés*. Le TE et les phases de PBL sont identifiés.
 2. **Où est ma prochaine chance ?** Pour chaque critère manquant : la prochaine séance datée qui l'évalue, sinon le prochain cours du syllabus, sinon l'alerte *requalification*.
@@ -19,7 +19,7 @@ Sur l'agenda réel de septembre 2026 : 176 séances académiques, 174 reliées a
 ## Ce qui est garanti
 
 - Aucun identifiant demandé, aucune donnée qui quitte le navigateur, aucune écriture dans PITCH. L'extension lit PITCH avec la session déjà ouverte de l'étudiant, en lecture seule.
-- Code source public, réutilisable par l'école.
+- Code source consultable publiquement. Il n'est placé sous aucune licence libre : une reprise par l'école se fait avec mon accord, que je donnerai volontiers dans un cadre convenu ensemble.
 - Programme et année sont des paramètres : le même outil sert aux autres cursus (ingénieur intégré, apprentissage) dès qu'un export cours × critères existe.
 
 ## Ce qu'il faudrait de l'école pour passer à l'échelle
